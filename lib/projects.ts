@@ -21,6 +21,94 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "nexa",
+    name: "Nexa",
+    icon: "chart",
+    previewImage: "/project-previews/nexa.jpg",
+    cardDescription:
+      "Business workspace combining clients, finances, Excel imports, customizable dashboards, and OpenAI-powered analytics.",
+    intro:
+      "An AI-powered business workspace that brings clients, services, income, and expenses together in one clear dashboard.",
+    overview:
+      "I built Nexa with Next.js and Supabase to help businesses turn scattered spreadsheets into a practical workspace. The product brings together client and service management, financial tracking, CSV and Excel imports, and customizable dashboard widgets. OpenAI API integration powers the AI features, including column-mapping assistance and a business assistant for questions about company metrics. The interface supports Russian, English, and Latvian, with plans for individual businesses and multiple company workspaces.",
+    role: "Full-stack development, business dashboard UX, data import workflows, OpenAI integration",
+    stack: ["Next.js", "React", "Supabase", "OpenAI API"],
+    stackGroups: [
+      {
+        title: "Platform",
+        tone: "violet",
+        items: ["Next.js", "React", "Supabase"],
+      },
+      {
+        title: "AI Integration",
+        tone: "emerald",
+        items: ["OpenAI API", "Business assistant", "AI column mapping"],
+      },
+      {
+        title: "Business Workflows",
+        tone: "amber",
+        items: ["Clients & services", "Income & expenses", "CSV / XLSX import"],
+      },
+      {
+        title: "Experience",
+        tone: "cobalt",
+        items: ["Customizable widgets", "Financial analytics", "RU / EN / LV"],
+      },
+    ],
+    highlights: [
+      "Combined client records, services, and financial tracking in one business workspace.",
+      "Integrated OpenAI-powered assistance for business questions and spreadsheet column mapping.",
+      "Created CSV and Excel import flows with reusable field mappings.",
+      "Built configurable dashboard widgets for income, expenses, and profit.",
+      "Delivered Russian, English, and Latvian interfaces with support for multiple company workspaces.",
+    ],
+    liveUrl: "https://nexa-rust-three.vercel.app/",
+  },
+  {
+    slug: "geologs",
+    name: "GEOLOGS.LV",
+    icon: "shield",
+    previewImage: "/project-previews/geologs.jpg",
+    cardDescription:
+      "Trilingual engineering services website for geological surveys, water wells, geothermal heating, and plumbing in Latvia.",
+    intro:
+      "A multilingual website connecting geological investigation, drilling, water supply, and engineering services with clear paths to consultation.",
+    overview:
+      "I developed GEOLOGS.LV with Next.js and Supabase for an engineering team working in Latvia. The website organizes a broad service offering into dedicated pages covering geological surveys, water wells, pumps, wastewater systems, geothermal heating, and irrigation. Latvian, Russian, and English navigation helps visitors explore services, review project examples, and request a quote. The visual direction combines on-site photography, a structured service catalog, and straightforward phone and WhatsApp contact paths.",
+    role: "Full-stack development, multilingual website structure, service presentation, responsive UI",
+    stack: ["Next.js", "React", "Supabase"],
+    stackGroups: [
+      {
+        title: "Platform",
+        tone: "violet",
+        items: ["Next.js", "React", "Supabase"],
+      },
+      {
+        title: "Content & Navigation",
+        tone: "emerald",
+        items: ["LV / RU / EN", "Dedicated service pages", "Project archive"],
+      },
+      {
+        title: "Customer Journey",
+        tone: "amber",
+        items: ["Quote requests", "Phone & WhatsApp", "Service FAQs"],
+      },
+      {
+        title: "Experience",
+        tone: "cobalt",
+        items: ["Responsive layout", "Project filters", "On-site photography"],
+      },
+    ],
+    highlights: [
+      "Structured geological, drilling, water supply, and geothermal services into a clear website hierarchy.",
+      "Delivered localized pages and navigation in Latvian, Russian, and English.",
+      "Created a project showcase with category filters and individual project pages.",
+      "Connected service information with quote requests, phone calls, and WhatsApp consultations.",
+      "Presented the team's process and service FAQs through a responsive interface.",
+    ],
+    liveUrl: "https://geologs.lv/lv/",
+  },
+  {
     slug: "eurodizains",
     name: "Eurodizains",
     icon: "cart",
