@@ -21,6 +21,50 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "demidrive",
+    name: "DemiDrive",
+    icon: "chart",
+    previewImage: "/project-previews/demidrive.jpg",
+    cardDescription:
+      "Trilingual automotive electronics website with an interactive 3D vehicle, dedicated service pages, and direct WhatsApp enquiries.",
+    intro:
+      "A multilingual website for an automotive electronics specialist in Jelgava, presenting diagnostics, control module programming, and car key services.",
+    overview:
+      "I built DemiDrive to give an independent automotive electronics specialist a clear online presence and a direct path from service discovery to enquiry. The website introduces diagnostics and electrical repairs, control module coding, and car key creation through dedicated service pages in English, Latvian, and Russian. An interactive 3D vehicle anchors the homepage, while service tabs, practical FAQs, specialist information, and WhatsApp links help visitors understand the offering and discuss their vehicle. The site also includes a workshop gallery section and a service-area map that loads only after visitor consent.",
+    role: "Website development, multilingual UI, interactive service presentation, responsive implementation",
+    stack: ["Next.js", "React"],
+    stackGroups: [
+      {
+        title: "Frontend",
+        tone: "violet",
+        items: ["Next.js", "React", "Responsive UI"],
+      },
+      {
+        title: "Interactive Experience",
+        tone: "cobalt",
+        items: ["3D vehicle presentation", "Service tabs", "Animation controls"],
+      },
+      {
+        title: "Content & Localization",
+        tone: "emerald",
+        items: ["EN / LV / RU", "Dedicated service pages", "Service FAQs"],
+      },
+      {
+        title: "Customer Journey",
+        tone: "amber",
+        items: ["WhatsApp enquiries", "Service area", "Consent-based map"],
+      },
+    ],
+    highlights: [
+      "Created a distinctive homepage with an interactive 3D vehicle and selectable service categories.",
+      "Presented diagnostics, module programming, and car key services through dedicated pages.",
+      "Delivered English, Latvian, and Russian navigation and content.",
+      "Connected service information and practical FAQs with direct WhatsApp enquiries.",
+      "Added visitor-controlled map loading and a workshop gallery section.",
+    ],
+    liveUrl: "https://www.demidrive.com/en",
+  },
+  {
     slug: "nexa",
     name: "Nexa",
     icon: "chart",
