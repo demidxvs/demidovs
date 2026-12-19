@@ -1,9 +1,9 @@
 export const SITE_URL = "https://www.demidovs.com";
 export const SITE_NAME = "Demidovs";
 export const PERSON_NAME = "Artyom Demidov";
-export const HOME_TITLE = "Demidovs | Full Stack Developer Portfolio";
+export const HOME_TITLE = "Artyom Demidov | Founder & Product Developer";
 export const HOME_DESCRIPTION =
-  "Demidovs is the portfolio of Artyom Demidov, a full stack developer building fast websites, dashboards, APIs, and admin panels.";
+  "Artyom Demidov builds and promotes digital products and improves workflows with AI. Currently building CarFora.lv.";
 
 export const SOCIAL_LINKS = [
   "https://github.com/demidxvs",

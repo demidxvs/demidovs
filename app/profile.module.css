@@ -1,0 +1,45 @@
+.page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 40px 24px;
+  background: #0a0a0a;
+  color: #b0b0b0;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: -.015em;
+}
+.profile { width: min(100%, 418px); }
+.profile h1 { font-size: 17px; font-weight: 500; color: #f4f4f4; }
+.role { color: #919191; margin-bottom: 28px; }
+.profile p + p { margin-top: 15px; }
+.profile button {
+  background: none;
+  border: none;
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+.profile a, .profile button { color: #ededed; }
+.profile p a { font-weight: 500; }
+.profile a:hover, .profile button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.clock {
+  margin: 34px 0 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #939393;
+  font-size: 13px;
+}
+.clock span { display: flex; align-items: center; gap: 7px; }
+.clock span::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #777;
+}
+.clock span[data-online="true"]::before { background: #52c785; }
+.clock time { font: 12px var(--font-geist-mono), monospace; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; }
