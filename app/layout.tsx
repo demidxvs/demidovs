@@ -47,9 +47,9 @@ export const metadata: Metadata = {
     description: HOME_DESCRIPTION,
   },
   icons: {
-    icon: "/branding/demidovs-mark.svg",
-    shortcut: "/branding/demidovs-mark.svg",
-    apple: "/branding/demidovs-mark.svg",
+    icon: "/branding/demidovs-mark.svg?v=2",
+    shortcut: "/branding/demidovs-mark.svg?v=2",
+    apple: "/branding/demidovs-mark.svg?v=2",
   },
 };
 
